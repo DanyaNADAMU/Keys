@@ -1,3 +1,12 @@
+---
+project: Keys
+ruleset: 2
+class: content
+staging: none
+production: none
+summary: Public identity material — OpenSSH/OpenPGP keys, S/MIME certificates, security contact.
+---
+
 # Keys — Project Agent Rules
 
 This file documents Keys-specific architecture, domain boundaries, and repository rules. Global standards live in `~/Projects/Agent/AGENTS.md` and apply unconditionally on top of this file.
