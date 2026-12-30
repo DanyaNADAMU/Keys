@@ -32,3 +32,22 @@ Verify timestamp proofs via OpenTimestamps:
 ```bash
 git ots verify
 ```
+
+## License
+
+The contents of this repository are released under **CC0 1.0 Universal**
+([`LICENSE`](LICENSE)). Public keys, fingerprints, `security.txt` and the
+OpenTimestamps proofs are facts about an identity, not authored works, so they
+are dedicated to the public domain: mirror, cache, vendor and re-publish them
+without asking and without carrying an attribution notice.
+
+Two limits are worth stating explicitly:
+
+* CC0 grants no right to impersonate `Danya` or `nada.mu`, to sign anything in
+  their name, or to present these materials as someone else's identity.
+* The files under [`web/`](web) are the text of `https://nada.mu/.well-known/`.
+  Reusing that prose elsewhere is permitted by CC0, but re-publishing it under
+  the `nada.mu` domain or implying the author's endorsement is not.
+
+Previously published commits remain available under the MIT license they
+carried at the time; CC0 1.0 applies to the current and future contents.
