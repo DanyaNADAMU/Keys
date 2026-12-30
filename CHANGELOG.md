@@ -17,6 +17,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Signing Key Drift**: The dashboard advertised the secondary signing key (`danya-git-2`) that was removed from the repository in v1.1.0; the card is gone and only the primary `danya-git` key is presented.
 
 ### Changed
+- **License: MIT → CC0 1.0 Universal.** Public keys, fingerprints, `security.txt`
+  and OpenTimestamps proofs are facts about an identity, not authored works, so
+  they are now dedicated to the public domain and can be mirrored and cached
+  without carrying a copyright notice. The README states in both languages that
+  CC0 grants no right to impersonate `Danya` or `nada.mu`. Commits published
+  before this change remain available under MIT.
 - **README links**: Repository layout links are now relative, so they resolve on GitHub instead of pointing at a local `file:///Projects/Keys` checkout.
 
 ## [v1.1.0] - 2026-11-15
